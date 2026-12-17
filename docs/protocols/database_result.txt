@@ -1,0 +1,4 @@
+Снимок восстановлен: True
+Остатки: [('L1', 60, 0), ('L2', 0, 0), ('L3', 50, 0)]
+foreign_key_check: []
+integrity_check: ok

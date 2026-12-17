@@ -1,0 +1,48 @@
+test_bad_date (test_trade.BusinessTests.test_bad_date) ... ok
+test_block_after_reserve_atomic (test_trade.BusinessTests.test_block_after_reserve_atomic) ... ok
+test_blocked_excluded (test_trade.BusinessTests.test_blocked_excluded) ... ok
+test_cancel_after_ship (test_trade.BusinessTests.test_cancel_after_ship) ... ok
+test_cancel_releases (test_trade.BusinessTests.test_cancel_releases) ... ok
+test_duplicate_lot (test_trade.BusinessTests.test_duplicate_lot) ... ok
+test_duplicate_order (test_trade.BusinessTests.test_duplicate_order) ... ok
+test_empty_order (test_trade.BusinessTests.test_empty_order) ... ok
+test_exact_expiry_is_eligible (test_trade.BusinessTests.test_exact_expiry_is_eligible) ... ok
+test_expired_excluded (test_trade.BusinessTests.test_expired_excluded) ... ok
+test_invalid_quantity_types (test_trade.BusinessTests.test_invalid_quantity_types) ... ok
+test_invariant_detects_corruption (test_trade.BusinessTests.test_invariant_detects_corruption) ... ok
+test_late_ship (test_trade.BusinessTests.test_late_ship) ... ok
+test_missing_passport (test_trade.BusinessTests.test_missing_passport) ... ok
+test_multiline_atomic (test_trade.BusinessTests.test_multiline_atomic) ... ok
+test_no_double_reserve (test_trade.BusinessTests.test_no_double_reserve) ... ok
+test_offer_constraints (test_trade.BusinessTests.test_offer_constraints) ... ok
+test_offer_cost_and_tie (test_trade.BusinessTests.test_offer_cost_and_tie) ... ok
+test_pack_multiple (test_trade.BusinessTests.test_pack_multiple) ... ok
+test_price_snapshot (test_trade.BusinessTests.test_price_snapshot) ... ok
+test_receive_pack (test_trade.BusinessTests.test_receive_pack) ... ok
+test_reference_fefo (test_trade.BusinessTests.test_reference_fefo) ... ok
+test_repeat_ship (test_trade.BusinessTests.test_repeat_ship) ... ok
+test_shortage_atomic (test_trade.BusinessTests.test_shortage_atomic) ... ok
+test_tie_by_id (test_trade.BusinessTests.test_tie_by_id) ... ok
+test_unknown_customer (test_trade.BusinessTests.test_unknown_customer) ... ok
+test_unknown_product (test_trade.BusinessTests.test_unknown_product) ... ok
+test_unknown_supplier (test_trade.BusinessTests.test_unknown_supplier) ... ok
+test_demo_independent_oracle (test_trade.CrossLanguageTests.test_demo_independent_oracle) ... ok
+test_shared_scenarios (test_trade.CrossLanguageTests.test_shared_scenarios) ... ok
+test_cancelled_roundtrip (test_trade.DatabaseTests.test_cancelled_roundtrip) ... ok
+test_foreign_key (test_trade.DatabaseTests.test_foreign_key) ... ok
+test_negative_quantity (test_trade.DatabaseTests.test_negative_quantity) ... ok
+test_reject_invalid_snapshot (test_trade.DatabaseTests.test_reject_invalid_snapshot) ... ok
+test_reserved_roundtrip (test_trade.DatabaseTests.test_reserved_roundtrip) ... ok
+test_roundtrip (test_trade.DatabaseTests.test_roundtrip) ... ok
+test_save_rollback (test_trade.DatabaseTests.test_save_rollback) ... ok
+test_shipped_roundtrip (test_trade.DatabaseTests.test_shipped_roundtrip) ... ok
+test_sql_integrity (test_trade.DatabaseTests.test_sql_integrity) ... ok
+test_sql_pack (test_trade.DatabaseTests.test_sql_pack) ... ok
+test_strict_quantity (test_trade.DatabaseTests.test_strict_quantity) ... ok
+test_wrong_product_allocation (test_trade.DatabaseTests.test_wrong_product_allocation) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 2.252s
+
+OK
+Compared 115 operation snapshots; Python = Java

@@ -1,0 +1,5 @@
+digraph G { graph [rankdir=TB, bgcolor="white",pad="0.25",nodesep="0.45",ranksep="0.55"]; node [shape=box,fontname="Times New Roman",fontsize=15,margin="0.16,0.12"]; edge [fontname="Times New Roman",fontsize=12];s [shape=ellipse,label="Начало"];i [shape=parallelogram,label="Товар, q, дата доставки"];v [label="Проверить количество и упаковку"];f [label="Отобрать партии товара:
+не заблокированы; паспорт задан;
+срок ≥ дата доставки; остаток > резерв"];sort [label="Сортировать по (expires, lot_id)"];init [label="remaining = q; plan = []"];loop [shape=diamond,label="Есть партия?"];take [label="take = min(remaining, quantity − reserved)
+Добавить (lot, take) в plan
+remaining = remaining − take"];done [shape=diamond,label="remaining = 0?"];out [shape=parallelogram,label="Вернуть план без изменения данных"];err [shape=parallelogram,label="Отказ: дефицит"];e [shape=ellipse,label="Конец"];s->i->v->f->sort->init->loop;loop->take[label="да"];loop->err[label="нет"];take->done;done->out[label="да"];done->loop[label="нет"];out->e;err->e;}
