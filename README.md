@@ -8,7 +8,7 @@ Python 3.10+ с SQLite 3.37+; JDK 21+ (`java` и `javac` должны быть �
 
 ## macOS и Linux
 
-Команды выполняются из каталога chemical_trade.
+Команды выполняются из корня проекта.
 
 ```sh
 python3 src/demo.py
@@ -58,4 +58,13 @@ L1: 100 кг P1, срок 01.03.2027; L2: 80 кг P1, срок 31.01.2027; L3: 5
 
 ## Хранение и версия
 
-Подготовлен локальный Git-репозиторий. Публикация не выполнялась. `docs/manifest.sha256` содержит SHA-256 исходных файлов (кроме себя и генерируемого build). Текущий коммит: `git log -1 --oneline`.
+Публичный репозиторий: https://github.com/kent-s-knopkoy/chemical-trade-practice
+
+Ветка `main` содержит исходники Python и Java, SQL-схему, учебную базу, сценарии, тесты, модели и протоколы. Для получения копии:
+
+```sh
+git clone https://github.com/kent-s-knopkoy/chemical-trade-practice.git chemical_trade
+cd chemical_trade
+```
+
+`docs/manifest.sha256` содержит SHA-256 файлов комплекта (кроме самого манифеста, Git-метаданных, build и кэшей). Текущий коммит: `git log -1 --oneline`.
